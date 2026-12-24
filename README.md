@@ -2,7 +2,7 @@
 
 # Certificates
 
-Repository with my certificates in Data, BI and Languages.
+Repository with my certificates in Finance, Data, BI and Languages.
 
 ## Categories
 
@@ -11,6 +11,7 @@ Repository with my certificates in Data, BI and Languages.
 - [Data / Pandas](./data/pandas/)
 - [BI / Tableau](./bi/tableau/)
 - [BI / Power BI](./bi/powerbi/)
+- [Finance / FP&A](./finance/fpa/)
 - [Languages](./languages/)
 
 ## File naming convention
